@@ -1,4 +1,4 @@
-SP Racing Betaflight Wiki
+# SP Racing Betaflight Wiki
 
 Here you'll find some handy hints and tips for the SP Racing FCs.
 
